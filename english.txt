@@ -1,0 +1,2200 @@
+1	If it snows, we ______ to the mountain.
+	won't go
+	don't going
+	didn't go
+	aren't go
+2	If I ______ enough time, I will visit my grandma.
+	Have
+	Had
+	will have
+	Has
+3	If you ______ exam, you will be in the first place..
+	pass
+	passed
+	will study
+	Studies
+4	If she ______ late, she will miss the train.
+	Is
+	Was
+	Will be
+	Were
+5	If they ______ the bus, they will arrive on time.
+	Catch
+	Caught
+	Catches
+	will catch
+6	If I ______ you, I would choose to be a pilot.
+	Were
+	Am
+	Will be
+	Was
+7	If I ______ you, I would say sorry
+	Were
+	Am
+	Will be
+	Was
+8	If I ______ a bird, I would fly to the USA.
+	Were
+	Am
+	Will be 
+	Was
+9	If he ______ a lie, he would be in trouble.
+	Told
+	Tells
+	Was telling
+	Will tell
+10	If I ______ you, I would take a break.
+	Were
+	Am
+	Will be
+	Was
+11	If it __________ the day after tomorrow, we will stay at home. 
+	Rains
+	Rain
+	Raining
+	Rained
+12	If you pull an all-nighter, you ______ the exam. 
+	will pass
+	Pass
+	would pass
+	Passed
+13	If he ______ the train, he will have to wait for the next one. 
+	Misses
+	Miss
+	Missed
+	Missing
+14	If they ______ late, we won’t be late
+	Are
+	Is
+	Were
+	Be
+15	If you ______, you will pass the exam. 
+	Study
+	Studied
+	Studying
+	Had studied
+16	If they ______ there early, they will get good seats.
+	Come
+	Came
+	Coming
+	Will come
+17	If the weather ______ nice, we will go for a walk.
+	Is
+	Be
+	Will be
+	Was
+18	If I ______ wings, I would fly to space. 
+	Had
+	Have
+	Has
+	Will have
+19	If I ______ rich, I would travel the world.
+	Were
+	Be
+	Was
+	Am
+20	If I ______ magician, I would change the world.
+	Were
+	Was
+	Am
+	Be
+21	If you ______ this button, the computer will turn off
+	Press
+	Pressed
+	Pressing
+	Presses
+22	If you ______ more fruits, you will stay healthy.
+	Eat
+	Eats
+	Ate
+	Eating
+23	If she ______ consistently, she will improve her skills
+	Practices
+	Practice
+	Practiced
+	Will practice
+24	If he ______ a lawyer, he would defend the guiltless.
+	Were
+	Was
+	Is
+	Be
+25	If you ______ the rules, you will not have problems.
+	Follow
+	Follows
+	Followed
+	Following
+26	If I ______ in Paris, I would visit Eiffel often.
+	Lived
+	Live
+	Living
+	Lives
+27	If he ______ now, he won’t be able to join the conference.
+	Leaves
+	Leave
+	Left
+	Leaving
+28	If I ______ my English every day, I will improve fast. 
+	Practice
+	Practiced
+	Practicing
+	Practices
+29	We ______ go out now, or we will be late. 
+	Must
+	Might
+	Could
+	Can
+30	You ______ park here; it is forbidden. 
+	Must not
+	Should
+	Can
+	May
+31	He ______ speak five languages fluently. 
+	Can
+	mustn’t
+	Could be
+	Should
+32	You ______ eat so much junk food; it’s unhealthy. 
+	shouldn’t
+	May
+	Could
+	Can
+33	She ______ finish the project by Thursday; it’s the deadline. 
+	Must
+	Can
+	Should
+	Might
+34	______ you help me with my assignment? 
+	Can
+	Must
+	Should
+	May
+35	They ______ drive so fast in the city; it’s dangerous. 
+	shouldn’t
+	Might
+	Could
+	May
+36	We ______ go to bed early because we have an exam tomorrow. 
+	Should
+	can’t
+	mustn’t
+	Might
+37	You ______ wear your coat; it’s going to snow. 
+	Should
+	mustn’t
+	Can
+	Could
+38	You ______ pay for the tickets before the flight. 
+	Must
+	Might
+	Could
+	can’t
+39	He ______ ride a bicycle when he was five. 
+	Could
+	Must
+	can’t
+	Should
+40	You ______ drink lots of water to be healthy. 
+	Should
+	mustn’t
+	Could
+	Can’t
+41	You ______ drive without a license. 
+	mustn’t
+	Could
+	Should
+	May
+42	We ______ visit our grandparent’s if we have time. 
+	Might
+	Mustn't
+	can’t
+	shouldn’t
+43	You ______ wear a seatbelt while flying. 
+	Must
+	might 
+	Could
+	shouldn’t
+44	We ______ take a taxi; it’s faster than the bus. 
+	Should
+	can’t
+	Might not
+	mustn’t
+45	You ______ take  outerwear; it’s going to be cold. 
+	Should
+	Might
+	Could
+	Can
+46	We ______ bring your own lunch, or we can buy food there. 
+	Can
+	mustn’t
+	Might
+	shouldn’t
+47	She ______ be more careful when crossing the road. 
+	Should
+	mustn’t
+	Can
+	May
+48	You ______ use your computer during the test. 
+	mustn’t
+	Should
+	Can
+	Might not
+49	She ______ be very rich; she owns four sports cars. 
+	Must
+	can’t
+	Could
+	Might have
+50	______ you pass me the bread, please? 
+	Could
+	May
+	Must
+	Should
+51	She ______ forget to bring her passport before flight. 
+	mustn’t
+	Could
+	Should
+	Can
+52	She ___    finish her homework before she go out.
+	Must
+	Can
+	May
+	Could
+53	She ___ speak English when she was younger.
+	Could
+	Must
+	Should
+	May
+54	___ you help me with this large boxes?
+	Could
+	Should
+	Must
+	Shall
+55	We ___ touch that wire. It’s dangerous!
+	Mustn’t
+	Can
+	Should
+	Might 
+56	We ___ wear a raincoat. It’s raining.
+	Should
+	Should not
+	May
+	May not
+57	She ___     try this meal. It’s delicious!
+	Should
+	Cannot
+	Must not
+	May not
+58	She ___ not eat fish because she’s allergic.
+	Can
+	Could not 
+	Had not to
+	Do
+59	They ___ visit Grandma this weekend. She is expecting them.
+	Should
+	Are
+	Able to
+	Cannot
+60	He is _…..__ only person who can solve this problem.  
+	The
+	An
+	a  
+	-
+61	Can you pass me _…..__ bread, please?  
+	the  
+	A
+	An
+	-
+62	 I need   ….._ hour to finish my homework.    
+	An
+	A
+	The
+	-
+63	 She has _…..__ university degree in jurisprudence.   
+	A
+	An
+	The
+	no article  
+64	_….._ sun sets in the west.   
+	The
+	An
+	A  
+	-
+65	She is _….._ best student in the university.   
+	The
+	an  
+	A
+	-
+66	 _….._ Earth is our home.   
+	The
+	An
+	A
+	-
+67	 _….._ moon is full tonight.  
+	The
+	An
+	A
+	-
+68	…..  sun rises in …. east.   
+	The/the
+	An/an
+	A/ the
+	-/ the
+69	_….._ Himalayas are …. tallest mountains.   
+	The/the
+	An/the
+	A/an
+	-/-
+70	_….._ Amazon is …. longest river.   
+	The/the
+	An/an
+	A/the
+	-/-
+71	 I saw _….._ bat in the tree last night.  
+	a
+	An
+	the  
+	-
+72	She is _….._ polite girl.   
+	a
+	an 
+	the  
+	-
+73	 _…..__ Sahara is …. largest hot desert in …. world.   
+	The/the/the
+	A/the/a
+	An/the/the
+	-/-/the
+74	_….._ Ural Mountains separate …. Europe and Asia.   
+	The/-
+	A/the
+	An/-
+	-/-
+75	 _….._ Dead Sea is known for its high salt content.   
+	The  
+	A  
+	An  
+	-
+76	 _…..__ Arctic Ocean is …. smallest ocean.  
+	The/the
+	A/the
+	An/a
+	-/an
+77	_….._ Black Sea is located between ….Europe and Asia.  
+	The/-
+	A/-
+	An/- 
+	-/-
+78	At this time tomorrow, she ______ a shower.
+	will be taking
+	Take
+	will take
+	will taking
+79	He ______ his friends at 8 p.m. tomorrow.
+	will be meeting
+	meets
+	will meeting
+	will met
+80	He ______ his pet tomorrow morning.
+	will be walking
+	do walk
+	walks
+	will walking
+81	At this time next month, we ______ on holiday.
+	will be going
+	will going
+	will not going
+	are going
+82	She ______ her new car next weekend.
+	will be driving
+	Drives
+	will drive
+	will driving
+83	Tomorrow at 6 p.m., I ______a new book.
+	will be reading
+	will read
+	 will reading
+	Read
+84	She______ this book this weekend.
+	will be reading
+	will read
+	Read
+	am reading
+85	I ______ a movie at 10 p.m. tomorrow.
+	will be watching
+	will watching
+	will watch
+	will be watch
+86	I ______ an email to my friend tomorrow. (plan)
+	am going to send
+	will send
+	Send
+	Sent
+87	He ______ a lawyer when he finishes school.
+	is going to be
+	Was
+	Is
+	Will
+88	______ she ______ a new car next week?
+	Is / going to buy
+	Will / bought
+	Does / buy
+	Is / buy
+89	______ she ______ her bike tomorrow?
+	Is / going to ride
+	Will / riding
+	Does / ride
+	Is / ride
+90	______ he ______ a party next Sunday?
+	Is / going to have
+	Will / having
+	Does / have
+	Is / have
+91	We ______tennis tomorrow.
+	are going to play
+	are going play
+	are going to playing
+	are going played
+92	He ______tomorrow.
+	is not going to work
+	is not going work
+	is not going to working
+	is not going worked
+93	They ______to Rome next month.
+	are going to travel
+	are going travel
+	are going to traveling
+	will be travel
+94	What are they going to do tonight?
+	They are going to watch a movie.
+	They will watching a movie.
+	They watch a movie.
+	They watched a movie.
+95	We ______ a cake this evening.
+	Are going to bake
+	will baking
+	Bakes
+	Baked
+96	I ______ my study room tomorrow afternoon.
+	am going to clean
+	will cleaned
+	Clean
+	Cleaned
+97	They ___ a taxi to the airport.
+	are going to take
+	will took
+	have take
+	are going take
+98	What are you going to do at this time tomorrow?
+	We are going to fly to New York.
+	We will flying to New York.
+	We fly to New York.
+	We flew to New York.
+99	Where _____ they _____ on holiday last year?
+	did / go
+	did / went
+	go / did
+	do / go
+100	A: _____ she _____ Jim last month?  B: No, she _______
+	Did / see / didn’t
+	* / saw / didn’t
+	Did / saw / didn’t
+	Did / see / did
+101	A: _____ did he _____ a job?  B: In the bank.
+	Where / get
+	When / get
+	Where / got
+	Who / get
+102	A: _____ did we have _____ dinner? B: Soup & fish
+	What / for
+	What / on
+	Where / in
+	Who / for
+103	A: Where _____ you last month? B: I _____ in California.
+	were / was
+	were / were
+	was / is
+	was / were
+104	I always _____ for 5 hours a day, but I _____ for 7 hours yesterday.
+	work / worked
+	works / worked
+	worked / worked
+	work / work
+105	Maria often _____ to work by taxi, but she _____ to work by bus yesterday.
+	gets / got
+	got / get
+	get / got
+	got / got
+106	Ben and Jill _____ football last weekend, but they rarely _____ football.
+	played / play
+	play / play
+	play / plays
+	play / played
+107	It _____ a lot in winter here, but it _____ last year
+	rains / snowed
+	snows / rains
+	snowed / rain
+	rain / snow
+108	Last year it _____ for two weeks, but it _____ just for a week.
+	snowed / rained
+	snows / rains
+	snowing / raining
+	snow / raining
+109	A: _____ it snow a little in winter in London? B: Yes, it _____ . But last winter it _____ snow at all.
+	Does / does / didn’t
+	Do / do / didn’t
+	Does / do / doesn’t
+	Do / does / don’t
+110	A: _____ you always work for 6 hours a day? B: Yes, I _____ . But last week I _____ for 6 hours a day.
+	Do / do / didn’t work
+	Do / did / didn’t worked
+	Did / did / don’t work
+	Do / did / don’t work
+111	A: _____ Anita _____ you yesterday evening? B: No, she _____ .
+	Did / help / didn’t
+	Did / helped / didn’t
+	Did / helped / did
+	Did / help / did
+112	Ali always _____ to work, but yesterday she_____ .
+	drives / walked
+	drive / walks
+	drove / walked
+	drive / walk
+113	It usually _____ a lot in winter but last year it _____ .
+	rains / snowed
+	rains / snows
+	rain / snowed
+	rain /snow
+114	Max and Malik usually _____ swimming at weekends, but last weekend they _____ football.
+	go / played
+	goes / played
+	went / play
+	went / played
+115	My friend left Brazil and moved _____ a small village.
+	To
+	In
+	At
+	For
+116	While it ________, we played in the garden.  
+	was raining  
+	Rained
+	rains  
+	rain  
+117	What ________ at that time yesterday?  
+	were you doing  
+	did you do  
+	you did  
+	did you does  
+118	I ________ a novel while she was watching a documentary.  
+	was reading  
+	read  
+	reading  
+	Reads
+119	We _________  when she arrived at the party.  
+	were dancing  
+	Were danced
+	dance  
+	dancing  
+120	While he ______ lunch, the phone rang.  
+	was preparing  
+	Prepared
+	prepares  
+	preparing  
+121	She ________ her homework from Russian at this time yesterday.
+	was doing
+	was done
+	Did
+	Done
+122	When she came home, her mum _________ a pizza.
+	was making
+	were making
+	Makes
+	Make
+123	She_____________ in the park when she accidentally saw them.  
+	was running  
+	ran  
+	run  
+	running  
+124	She ______ a photo when she dropped her camera unexpectedly.  
+	was taking  
+	took  
+	take  
+	taking  
+125	We _____ our friend while we _____ the shopping
+	met / were doing
+	was meeting / did
+	meet / do
+	met / did
+126	She _____ for her things when she ____ someone call her name.
+	was paying / heard
+	paid / was hearing
+	was paying / hear
+	pay / heard
+127	I _____ a blue coat yesterday.
+	was wearing
+	Weared
+	Wear
+	was wear
+128	While they _____ a drink, a waitress _____ a pile of plates.
+	were having / dropped
+	had / was dropping
+	have / drop
+	have / dropped
+129	While the waitress _____ up the broken plates, she _____ her finger.
+	was picking / cut
+	picked / was cutting
+	pick / cut
+	picks / cut
+130	While she_____ this morning, she _____ her money.
+	was shopping / lost
+	shopped / lose
+	shopped / was losing
+	shop / lose
+131	She _____ and she_____ the knife.
+	was cooking / dropped
+	cooked / was dropping
+	cook / drop
+	cooked / drop
+132	When we _____ at the party, everyone _____ a good time.
+	arrived / was having
+	was arriving / had
+	arrived / had
+	arrived / were having
+133	He _____ to the radio when the phone _____.
+	was listening / rang
+	listened / was ringing
+	am listening / was ringing
+	listen / is ringing
+134	I _____ hello to the kids, but they didn’t say anything because they _____ a cartoon.
+	said / were watching
+	say / watched
+	was / saying
+	said / watched
+135	What _____ at 7.00 yesterday?
+	were you doing
+	did you do
+	you did
+	are you doing
+136	He __________  a newspaper when I called him.  
+	was reading  
+	read  
+	reads  
+	reading  
+137	We __________ football at 4 p.m yesterday.  
+	were playing  
+	played  
+	play  
+	playing  
+138	She _________ her homework when the power went out.  
+	was doing  
+	does  
+	doing
+	Do
+139	She _____________ TV when I texted her.  
+	was watching  
+	watched  
+	watch  
+	watching  
+140	They  _________ lunch when their friends arrived.  
+	were making  
+	made  
+	make
+	making
+141	He ____________ on his project when his computer crashed.  
+	was working  
+	worked  
+	work
+	working
+142	She _____________ in the sun when she accidentally fell asleep.  
+	was lying  
+	lied  
+	Lie
+	lying
+143	We ___________ for our exam last night when they called.  
+	were studying  
+	studied  
+	study  
+	studying  
+144	The teacher _______ when the director entered the classroom.  
+	was explaining  
+	explained  
+	explain  
+	explaining  
+145	I ___________ around the store when I unexpectedly saw him.  
+	was looking  
+	Looked
+	look  
+	looking  
+146	He _____________ in the library when she found him yesterday.  
+	was studying  
+	studied  
+	study  
+	studying  
+147	They __________ dinner when the phone rang.  
+	were making  
+	made  
+	make  
+	making  
+148	They __________ in the garden when it rained.  
+	were working  
+	worked  
+	 work  
+	working  
+149	She____________ her favorite TV show yesterday evening.  
+	was watching  
+	watched
+	watch  
+	watching  
+150	They ____________ for the taxi when it started snowing heavily.  
+	were waiting  
+	waited  
+	wait  
+	waiting  
+151	We ______ wear glasses but got surgery.  
+	used to  
+	use to  
+	am using  
+	was  
+152	She ______ be a very good singer in her youth.  
+	used to  
+	is used to  
+	does  
+	had  
+153	He ______ be much taller than them in class.  
+	used to  
+	was using  
+	is used to  
+	uses  
+154	She _______ feel lonely in a crowd, but now she enjoys it.  
+	used to  
+	use to  
+	am using  
+	have  
+155	They ______ believe in magic tales when they were kids.  
+	used to  
+	are used to  
+	use to
+    /////////// 
+156	She ______ be a shy person, but she’s more confident now.  
+	used to  
+	use to  
+	was using  
+	does  
+157	He ______ have a pet cat when he was younger.  
+	used to  
+	uses to  
+	is using  
+	has  
+158	We _______ be loud in class, but now we are quiet 
+	used to  
+	was used to  
+	use to  
+	does  
+159	She ______ hate broccoli as a child.  
+	used to  
+	am using  
+	use  
+	Do
+160	They ______ be very active, but now they prefer relaxing.  
+	used to  
+	use to  
+	are using  
+	does  
+161	We ______ be a vegetarian until last year.  
+	used to  
+	was using  
+	is used to  
+	does  
+162	We______ be bad at chemistry, but now we are good.  
+	used to  
+	am using  
+	use  
+	does  
+163	We _____ be very close as friends.  
+	used to  
+	use to  
+	are using  
+	used  
+164	They _____ be best friends before they moved away.  
+	used to  
+	using  
+	are used to  
+	have  
+165	She_____ like rock music when she was a teenager.
+	used to
+	should
+	could
+	Were
+166	A: I thought there was a supermarket here. B: There _____ be. It’s now a theatre.
+	used to
+	should
+	would
+	had to
+167	It is funny. We really enjoy jogging now but we_____.
+	didn’t use to
+	used to
+	was used to
+	got used to
+168	She  ______ be afraid of dogs when she was little.  
+	used to  
+	use to  
+	is using  
+	was  
+169	They  _______ have long hair in high school.  
+	used to  
+	uses to  
+	was used to  
+	had  
+170	She_____ be active when she was a kid.  
+	used to  
+	use to  
+	am using  
+	used  
+171	We want ___ a doctor.
+	to be 
+	be 
+	being
+	Been
+172	He likes ___ fairytales.
+	To read
+	Read
+	Was reading
+	Reads
+173	We decided __ a new house.
+	To buy
+	Buy
+	buying
+	bought
+174	She forgot ____ her tasks.
+	To do
+	Do
+	Done
+	Does
+175	I need ____ to the market.
+	To go 
+	Went
+	Go
+	Gone
+176	They hope ____ us soon.
+	To see
+	Seeing
+	Saw
+	See
+177	He hates ____ music.
+	To play
+	Has played
+	Plays
+	played
+178	We promised _____ on time.
+	To come
+	Come
+	coming
+	Comes
+179	I want ___ my friends.
+	To visit
+	Visit
+	visiting 
+	visited
+180	They plan ____ a holiday.
+	To take
+	Taking
+	Took
+	Take
+181	She needs ___ her room.
+	To clean
+	cleaning
+	Clean
+	cleaned
+182	We agreed ____ as a group.
+	To work
+	working
+	Work
+	worked
+183	He refused ____ the window.
+	To open
+	opened
+	Open
+	Was opening
+184	She forgot ___ the email.
+	To post
+	Post
+	posted
+	Posts
+185	She started _____ the piano.
+	To learn
+	Learns
+	learned
+	Learn
+186	He wants ____ a lawyer.
+	To become
+	becoming
+	become
+	became
+187	We like __ hockey.
+	To play
+	Plays
+	Play
+	played
+188	We decided___ late.
+	To leave
+	leaving
+	Leave
+	Left
+189	She needs ___ Spanish.
+	To learn
+	Learn
+	Learnt
+	learned
+190	They hope ___ a new car.
+	To buy
+	buying
+	bought
+	Buy
+191	We love ___ to the radio.
+	to listen 
+	listens
+	listen
+	listened
+192	She forgot ___   the car.
+	To lock
+	Lock
+	locked
+	locks
+193	We want ___ them soon.
+	To see
+	See
+	seeing
+	Saw
+194	She promised ___ him.
+	To call
+	Call
+	calling
+	called
+195	He agreed ___ the tax.
+	To pay
+	paying
+	pay 
+	Paid
+196	They need ___ the taxi.
+	To catch
+	catch
+	catching
+	caught
+197	She likes ___ unusual things.
+	To try
+	Try
+	Tried
+	Tries
+198	He decided ___ abroad.
+	To study 
+	studying
+	study
+	studies
+199	We wanted …….
+	To know 
+	knowing
+	Know
+	knows
+200	He forgot __   _ the conference.
+	To attend 
+	attend
+	attends
+	attended
+201	She needs ___   her   homework.
+	To do 
+	Doing 
+	Did
+	done 
+202	They decided ___ alone.
+	To stay
+	Stays
+	Stay
+	stayed
+203	He hopes ___ a journalist.
+	To become 
+	become
+	becomes
+	became
+204	We agreed ____ them
+	To help
+	Help
+	Helped
+	Be help
+205	We love ____   _ newspapers.
+	To read
+	Reads
+	Read
+	Red
+206	She promised ____ my letter.
+	To read
+	Reads
+	Red
+	Read
+207	She wants _   ___ to the gym.
+	To go
+	Go 
+	Going
+	Gone
+208	He forgot ___   _ the radio.
+	To turn off
+	Turned on
+	Turned off
+	Turn off
+209	We plan __ dinner.
+	To have
+	Having
+	had 
+	Have
+210	He prefers____ breakfast.
+	To have 
+	Has
+	Had
+	Have
+211	They decided ___ a new house.
+	To buy
+	Buy
+	Buying
+	Bought
+212	We hope _    ___you soon.
+	To see
+	See
+	Seeing
+	Seen
+213	We plan ____ to Australia next year.
+	To travel
+	Travel
+	Traveled
+	traveling
+214	He wants __   _ a chemist.
+	To become
+	becoming
+	Become
+	Becomes
+215	They decided ___ in the garden.
+	To walk
+	Walk
+	Walking
+	Walked
+216	She needs _   __ early.
+	To leave
+	Leaved
+	Left
+	Leave
+217	We agreed ___ our tasks together.
+	To do
+	Doing
+	Do
+	Did
+218	They hope ___ next week.
+	To arrive
+	Arriving
+	Arrived
+	Arrive
+219	We promised ___ them.
+	To call
+	Call
+	Calling
+	Called
+220	We want ____ an email.
+	To send
+	Send
+	Sending
+	Sent
+221	We decided __   _ a horror film.
+	To see
+	Seeing
+	Saw
+	See
+222	He forgot _   __ the door.
+	To close
+	Close
+	Closes
+	Closed
+223	She needs __   _ hard.
+	To work
+	Being work
+	Worked
+	Work
+224	You want ___ another chance.
+	To have
+	Have
+	Having
+	Had
+225	She forgot ___ the door before going out.
+	To lock
+	Locks
+	Locked
+	Lock
+226	She learned ___ when she was five.
+	To swim
+	Swims
+	Swam
+	Swim
+227	You hope __ the game tomorrow.
+	To win
+	Win
+	Winning
+	Won
+228	He offered ___ me with my tasks.
+	To help
+	Helping
+	Help
+	Helped
+229	She pretended ___ asleep.
+	To be 
+	Being
+	Be
+	Been
+230	We saw him _   __ his new car.
+	Drive
+	to drive 
+	Drove
+	Drives
+231	They made their brother ___ his homework.
+	Do 
+	Done 
+	Doing 
+	 To do
+232	We want them ____ at the conference.
+	To speak
+	Speak
+	Spoken
+	Speaking
+233	I heard the baby _____ in the next room.
+	Cry
+	Cried
+	Cries
+	to cry
+234	The teacher made us ______ the homework.
+	Do
+	Doing
+	to do
+	Did
+235	We expect him ____ the task on time.
+	To complete
+	Completing
+	Complete
+	Completed
+236	We let our children ____ late on weekends.
+	Stay up
+	To stay up 
+	Staying up
+	Stayed up
+237	He watched us ____ football in the street.
+	Play
+	to play
+	Plays
+	Played
+238	She got her sister ___ her to the airport.
+	To drive
+	Driving
+	Drives
+	Drive
+239	We saw the plane ____ over the buildings.
+	Fly
+	Flies
+	to fly
+	Flown
+240	He let his brother ____ his dress.
+	Borrow
+	to borrow
+	borrowing 
+	Borrowed
+241	They want their guests ____ comfortable.
+	To feel
+	Feeling
+	Feel
+	Felt
+242	The director wants teachers _____ the conference.
+	To attend
+	Attend
+	Attending
+	Attended
+243	You want me ____ my homework.
+	To finish
+	Finish
+	Finishing
+	Finished
+244	We saw them ___ in the garden.
+	Run
+	to run
+	Ran
+	Runs
+245	We heard them ___ a song.
+	Sing
+	to sing
+	Sings
+	Sang
+246	The teacher made the students ___ an article.
+	Write
+	to write
+	Writing
+	Wrote
+247	I let my friend ___my book.
+	Borrow
+	to borrow
+	Borrowing
+	Borrowed
+248	He wants her ___ a lawyer.
+	To become 
+	Become
+	Becoming
+	Became
+249	The coach made the players ___ extra laps.
+	Run 
+	To run
+	Running
+	Ran
+250	You want me ___ the truth.
+	To know
+	Knowing
+	Knew
+	Know
+251	She let the children __ in the street.
+	Play
+	to play 
+	Playing
+	Played
+252	The film made me ___ angry.
+	Feel
+	to feel
+	Feeling
+	Felt
+253	He wants his friend ___ him soon.
+	To visit
+	Visiting
+	Visited
+	Visit
+254	We made her ___ for her mistake.
+	Apologize
+	to apologize
+	Apologizing
+	Apologized
+255	You let your brother ____ your computer.
+	Use
+	Used
+	Using
+	to use
+256	He made his son ___ his room.
+	Clean
+	Cleaning
+	Cleaned
+	to clean
+257	We want you ____ the group.
+	To join
+	Join
+	Joining
+	Joined
+258	The trainer made the team ___ regularly.
+	Practice
+	Practicing
+	to practice
+	Practiced
+259	I want him____English.
+	To learn
+	Learn
+	Learning
+	Learned
+260	We let you ____ your opinion.
+	Explain
+	to explain
+	Explaining
+	Explained
+261	The teacher made the students ___ in the debate.
+	Participate
+	Participating
+	To participate
+	Participated
+262	She wants her employees ____ their skills
+	to improve
+	Improve
+	Improving
+	Improved
+263	We want you ___ your best to win the game.
+	To try
+	Try
+	Trying
+	Tried
+264	He picks up the oranges _____ the tree.
+	from 
+	for
+	on 
+	At
+265	 Get _____ the train. 
+	 on 
+	 in 
+	 to
+	 out 
+266	He lives _____ Boston.
+	In
+	on 
+	It
+	city 
+267	A nurse looks _____ sick people in hospital. 
+	After
+	or 
+	At
+	helps
+268	 There’s a present…… me.
+	 For
+	 -
+	about
+	on 
+269	Tourists come _____ bus.
+	by 
+	To
+	Of
+	With
+270	We drive the children _____ school.
+	 To
+	 at 
+	 of 
+	 go 
+271	He said he’d married a woman _____ had been married 2 times before.
+	 who 
+	which
+	where 
+	whose
+272	Train is ______ plane.
+	as safe as
+	safer
+	safest
+	the safest
+273	Concordes are not so ______ planes.
+	expensive as
+	expensive
+	as expensive
+    //////s
+274	Mercury is the ______ planet to the earth.
+	nearest
+	near
+	farther
+	far
+275	Anvar is 25 years old. Alisher is 20. Anvar is ______ than Alisher.
+	older
+	younger
+	oldest
+	youngest
+276	She came late because she can’t run ______ the others.
+	as fast as
+	faster
+	as quickly
+	the fastest of
+277	Trains in Tashkent are more crowded _____ in Khorezm.
+	than
+	like
+	as
+	that
+278	Who is the _____ woman in the Central Asia?
+	richest
+	rich
+	the richest
+	most rich
+279	This is the ______ food I have ever ate.  
+	most delicious  
+	more delicious  
+	 the most delicious  
+	 deliciousest  
+280	This is the ______ film I have ever watched.  
+	most interesting  
+	more interesting  
+	interesting  
+	interestingest  
+281	This is the ______ house in the city.  
+	most expensive  
+	more expensive  
+	expensive  
+	expensivest
+282	The higher is the fence, ___ is the neighbor.
+	the better
+	Better
+	Best
+	the best
+283	___ books you read, ___ knowledge you’ll earn.
+	the more / the more
+	the more / more
+	more / more
+	the most / the most
+284	She is ___ clever ___ his brother.
+	as / as
+	so / as
+	as / like
+	similar / as
+285	He is ______ his brother.  
+	as tall as  
+	so tall as  
+	as taller as  
+	not so taller as  
+286	This sweet is ______ the one they had yesterday.  
+	as delicious as  
+	so delicious as  
+	as more delicious as  
+	not so more delicious as  
+287	This car is ______ that one.  
+	not so expensive as  
+	so expensive 
+	as more expensive as  
+	not so more expensive as  
+288	This computer is not ______ the one I used before.  
+	so fast as  
+	as fast as  
+	 as faster as  
+	not so faster as  
+289	New manager is ___ the last one.
+	as kind as  
+	so kind 
+	as kinder as  
+	not so kinder as  
+290	He is ______ his father.  
+	as kind as  
+	so kind as  
+	as kinder as  
+	not so kinder as  
+291	Antalia is a city ____ you can see growing bigger with each year.
+	Which
+	Who
+	What
+	When
+292	The book ______ I borrowed from you is very wonderful.
+	Which
+	who  
+	whose  
+	where  
+293	The woman ______ is standing at the door is my aunt.
+	who  
+	whose  
+	where  
+	Which
+294	The flat ______ we visited two days ago is for sale.  
+	Which
+	who  
+	whose  
+	why  
+295	The woman ______ bag was stolen is crying.  
+	Whose
+	who  
+	which 
+	where  
+296	This is the park ______ we play tennis.  
+	where  
+	When
+	who  
+	which 
+297	The boy ______ won the game is my brother.  
+	Who
+	whose  
+	which 
+	where  
+298	The car ______ is parked outside belongs to my mother.  
+	Which
+	who  
+	whose  
+	where  
+299	The man ______ phone rang is my father.  
+	Whose
+	who  
+	which 
+	where  
+300	This is the cafe ______ we had lunch yesterday.  
+	Where
+	who  
+	which 
+	When
+301	The dog ______ barked all night is very noisy.  
+	Which
+	who  
+	whose  
+	where  
+302	The pencil______ is on the table belongs to him.  
+	Which
+	who  
+	whose  
+	where  
+303	The woman ______ is wearing jeans is my boss.  
+	Who
+	whose  
+	which 
+	where  
+304	This is the school ______ I studied as a child.  
+	Where
+	who  
+	How
+	When
+305	The cat______ is sitting on the table is very funny.  
+	Which
+	who  
+	whose  
+	where  
+306	The boys ______ are playing football is my friends.  
+	Who
+	whose  
+	which 
+	where  
+307	The car ______ is parked outside is cheap.  
+	Which
+	who  
+	whose  
+	where  
+308	The woman ______ bag was stolen is crying.  
+	Whose
+	who  
+	which 
+	where  
+309	This is the park ______ we play everyday.  
+	Where
+	who  
+	Whose
+	When
+310	The meal ______ is on the table is mine.
+	Which
+	who  
+	whose  
+	where  
+311	The woman ______ wallet was stolen phoned the police.
+	Whose
+	who  
+	which 
+	where  
+312	Bruno Mars is the singer ______ songs I like best.
+	Whose
+	whom 
+	which 
+	that 
+313	A lake ______ is polluted is not safe for swimming.
+	Which
+	whose 
+	who  
+	when
+314	People ______ study the chemistry are called chemists.
+	who  
+	whose  
+	where  
+	which
+315	A library is a place ______ we can borrow books.
+	Where
+	Here
+	whose
+	When
+316	I’ve got a friend ______ brother is a doctor.
+	Whose
+	who 
+	which 
+	Where
+317	His wife, ______ lives in London, is a fashion model.
+	who  
+	which 
+	where  
+	-
+318	This car is __________ the one we bought last year.  
+	as fast as  
+	So fast  
+	so fast as  
+	all of the above  
+319	The new computer is __________ the old one in terms of work.  
+	as good as  
+	so good as  
+	better that  
+	good as
+320	He is __________ his best friend when it comes to solving the problem.  
+	as smart as  
+	so smart than 
+	smart than  
+	all of the above  
+321	The new iPhone is __________ the previous model in terms of appearance.  
+	not so good as  
+	so good as  
+	good than  
+	all of the above  
+322	The meeting was __________ we expected.  
+	not so exciting as  
+	much exciting as  
+	exciting than  
+	the most exciting
+323	The new manager is __________ the previous one in controlling clients.  
+	 not so efficient as  
+	 so efficient as  
+	 more efficient 
+	 not as efficient 
+324	This newspaper is __________ than that one. 
+	 more interesting
+	Interesting
+	the most interesting 
+	many interesting 
+325	I haven’t _____ my parents more than six years.
+	Seen
+	Seeing
+	to see
+	See
+326	She’ll see what we have ___ about her recently. 
+	written
+	Wrote
+	Write
+	writing
+327	This year we have ___ a good harvest of wheat. 
+	Grown
+	Grew
+	Grow
+	growing
+328	How long has he _____ the doctor? 
+	Been
+	to be
+	Being
+	Be
+329	I have never ___ London.
+	Been to
+	Being to
+	Be to
+	to be to
+330	The man ________ over there is my boyfriend.
+	standing
+	Stand
+	Stood
+	is standing
+331	Do you see that woman _________ to your manager?
+	talking
+	Talks
+	Talked
+	to talk
+332	She decided to go __________ after work.
+	shopping
+	to shop
+	Shop
+	shopped 
+333	She watched the plane _________ up until it became quite a small spot in the sky.
+	Going
+	Went
+	To go
+	Goes
+334	You have been ______ the house since morning.
+	cleaning
+	cleaned
+	are cleaning
+	has cleaned
+335	He______ at everyone today.
+	has shouted
+	had shouted
+	have shouting
+	has shouting
+336	We ______ this novel for a week now.
+	have been reading
+	had read
+	was reading	
+	has been reading
+337	We ______ our uniforms all day.
+	have been wearing
+	have worn
+	am wearing
+	have wear
+338	How long ______ they ______ for the course?
+	have / been studying
+	has / been studying
+	had / studying
+	did/studied
+339	I have never ___ China. 
+	Been to
+	Being to
+	Be to
+	to be to
+340	We ______ the train today. 
+	have missed 
+	has missed
+	Missing
+	to miss
+341	She ______ uncomfortable shoes all day.
+	has been wearing
+	have worn
+	am wearing
+	have been wearing
+342	How long ______ they ______ Italian?
+	have / been learning
+	has / been learning
+	had / learning
+	did / learned
+343	______ in the garden she heard a strange noise.
+	Working
+	Worked
+	Work
+	Works
+344	______ his homework he went out to play.
+	Having done
+	Doing
+	Did
+	Does
+345	______ loudly the children woke up their parents.
+	Crying
+	Cried
+	Cries
+	Cry
+346	______ a new book he decided to write a review.
+	Having read
+	Read
+	Reads
+	Have read
+347	______ quickly she caught the last bus.
+	Running
+	Ran
+	Runs
+	Run
+348	______ a song, they all started dancing.
+	Singing
+	Sang
+	Sing
+	Sings
+349	______ his phone, he noticed a missed call.
+	Checking
+	Checked
+	Checks
+	Check
+350	______ the letter, she smiled happily.
+	Writing
+	Wrote
+	Writes
+	Written
+351	______ the news, he became worried.
+	Having heard
+	Heard
+	Hears
+	Hear
+352	______ to music, she finished her work quickly.
+	Listening
+	Listened
+	Listens
+	Listen
+353	______ the cake, she remembered her mother. 
+	Baking
+	Baked
+	Bakes
+	Bake
+354	______ at the stars, they forgot the time.
+	Looking
+	Looked
+	Looks
+	Look
+355	______ a cup of tea, she relaxed in the living room.
+	Drinking
+	Drank
+	Drinks
+	Drink
+356	______ in the park, they enjoyed the fresh air.
+	Walking
+	Walked
+	Walks
+	Walk
+357	______ the painting, she admired the colours.
+	Observing
+	Observed
+	Observes
+	Observe
+358	______ the mistakes, he corrected them immediately.
+	Noticing
+	Noticed
+	Notices
+	Notice
+359	______ the keys, she could not enter the house. 
+	Having lost 
+	Loose 
+	Lost 
+	Loosed 
+360	______ the instructions, he completed the task perfectly.
+	Following
+	Followed
+	Follows
+	Follow
+361	______ the report, she submitted it to her manager.
+	Having finished
+	Having finish
+	Finishing
+	Finished
+362	______ a dinner, they went for a walk.
+	Having eaten
+	Having eat
+	Eating
+	Ate
+363	______ the instructions, he completed the task easily.
+	Having understood
+	Understand
+	Understood
+	Having understand
+364	______ all questions, she felt confident.
+	Having answered
+	Answering
+	Having answer
+	Answered
+365	______ the truth, he decided to apologize.
+	Having realized
+	Realize
+	Having realize
+	Realized
+366	______ the book, he returned it to the library.
+	Having read
+	Reading
+	Read
+	Having reading
+367	______ his homework, he went out to play.
+	Having done
+	Does 
+	Done
+	Having do
+368	______ the letter, she felt relieved.
+	Having sent
+	Send
+	Having send
+	Sent
+369	______ the exam, he went to the cinema with his friends.
+	Having passed
+	Passes
+	Having pass
+	Passed
+370	______ the mistake, she corrected it immediately.
+	Having noticed
+	Noticing
+	Having notice
+	Noticed
+371	______ the work early, they went home.
+	Having finished
+	Finish
+	Having finish
+	Finished
+372	______ the news, she called her parents.
+	Having heard
+	Hears
+	Having hear
+	Heard
+373	______ the room, he turned off the lights.
+	Leaving 
+	Leave
+	Having leave
+	Left
+374	______ a new job, she moved to another city.
+	Having gotten
+	Gets
+	Having get
+	Got
+375	______ the message, he replied immediately.
+	Having received
+	Receive
+	Having receive
+	Received
+376	This museum … every day from 10 a.m. to 6 p.m.
+	is visited
+	is visit
+	Visits
+	are visited
+377	Millions of books … in this publishing house every year.
+	are printed
+	is printed
+	Print
+	Prints
+378	Coffee … in Brazil and Colombia.
+	is grown
+	are grown
+	Grow
+	Grows
+379	English … all over the world.
+	is spoken
+	are spoken
+	Speak
+	Speaks
+380	These toys … in China.
+	are made
+	is made
+	Make
+	Makes
+381	The doors … every morning by the cleaner.
+	are locked
+	is locked
+	Lock
+	Locks
+382	This film … as a comedy.
+	is known
+	are known
+	Knows
+	Know
+383	The letters … to the office every day.
+	are sent
+	is sent
+	Sends
+	Send
+384	The Olympic Games … every four years.
+	are held
+	is held
+	Hold
+	Holds
+385	The rooms … every day.
+	are cleaned
+	is cleaned
+	Clean
+	Cleans
+386	The letter … yesterday.
+	was sent
+	were sent
+	is sent
+	Sends
+387	These beautiful cups … by hand.
+	were made 
+	was made
+	are made
+	Made
+388	The window … by the boy last night.
+	was broken
+	were broken
+	is broken
+	Broke
+389	When … the telephone … ?
+	was / invented 
+	were / invented
+	is / invented
+	did / invent
+390	The students … about the test yesterday.
+	were informed 
+	was informed
+	are informed
+	Informed
+391	The party … last Saturday.
+	was held
+	were held
+	is held
+	Held
+392	Where … this book … ?
+	was / bought
+	were / bought
+	are / bought
+	did / buy
+393	The old buildings … down last month.
+	were knocked 
+	was knocked
+	are knocked
+	Knocked
+394	The tickets … online yesterday.
+	were booked 
+	was booked
+	is booked
+	Booked
+395	The results … tomorrow.
+	will be published
+	will publish
+	will published
+	is published
+396	The new cinema … next year.
+	will be opened 
+	will open
+	is opened
+	Opens
+397	Do not worry! The package … to you soon.
+	will be sent 
+	will send
+	Sends
+	Is be sent
+398	The meeting … on Monday.
+	will be held 
+	will held
+	will be hold
+	Holds
+399	I am sure you … by a manager.
+	will be called 
+	will call
+	called
+	Call
+400	The final match … live on TV.
+	will be shown 
+	will show
+	will be show
+	Shows
+401	Many new houses … in this city since 2020.
+	have been built
+	has been built
+	were built
+	are built
+402	This problem … yet.
+	hasn’t been solved 
+	hasn’t solved
+	haven’t been solved
+	isn’t solved
+403	The book … into 20 languages.
+	has been translated 
+	have been translated
+	was translating
+	are translated
+404	The thief … by the police.
+	has been caught
+	have been caught
+	are caught
+	were caught
+405	She said, “I can swim.” → She said that she ___ swim.
+	could
+	should
+	will
+	Have to
+406	He said, “I may come.” → He said that he ___ come.
+	Might
+	Could
+	Can
+	Must
+407	She said, “I must study.” → She said that she ___ study.
+	had to
+	Can
+	Be able to
+	Should
+408	He said, “I am reading a book.” → He said that he ___ a book.
+	was reading
+	Reads
+	Read
+	 Reading
+409	She said, “I bought a car.” → She told me that she ___ a car.
+	had bought
+	Buying
+	Buy
+	is bought
+410	He said, “I have been working.” → He said that he ___ working.
+	had been
+	Is
+	Can 
+	Was
+411	She said, “I was sleeping.” → She said that she ___ sleeping.
+	Had been 
+	Is
+	Were
+	Are
+412	He said, “I will be studying.” → He said that he ___ studying.
+	Would be
+	Was been
+	Is
+	Were
+413	She said, “I am going to travel.” → She said that she ___ to travel.
+	Was going 
+	 Going
+	Will
+	Goes
+414	He said, “I like coffee.” → He said that he ___ coffee.
+	Liked
+	 is like
+	Like
+	Is liking
+415	She said, “I don’t understand.” → She said that she ___ understand.
+	Didn’t
+	Aren’t
+	Don’t
+	Hasn’t
+416	He said, “I won’t come.” → He said that he ___ come.
+	wouldn’t
+	Aren't
+	didn’t
+	doesn’t
+417	She said, “I am not feeling well.” → She said that she ___ well.
+	was not feeling
+	are not feeling
+	did not feel
+	does not feel
+418	He said, “I haven’t seen him.” → He said that he ___ him.
+	had not seen
+	is not seen
+	didn’t see
+	does not see
+419	He said, “Close the door.” → He told me ___ the door.
+	to close
+	 Had closed
+	closing
+	closed
+420	She said, “Don’t be late.” → She told me ___ late.
+	not to be
+	 be
+	not 
+	to not
+421	He said, “Please, help me.” → He asked me ___ him.
+	to help
+	Not help
+	Are help
+	helps
+422	She said, “Turn off the light.” → She told me ___ off the light.
+	to turn
+	Not turn
+	Are turning
+	Is turn
+423	He said, “Don’t touch it.” → He told me ___ it.
+	not to touch
+	not touching
+	have touch
+	To touching
+424	She said, “I met her yesterday.” → She said that she had met her ___.
+	the day before
+	tomarrow
+	Tonight
+	Today
+425	He said, “I will go tomorrow.” → He said that he would go ___.
+	the next day
+	Tonight
+	Today
+	yesterday
+426	She said, “I am here.” → She said that she was ___.
+	There
+	Where
+	Station
+	At
+427	He said, “This is my book.” → He said that ___ was his book.
+	That
+	It
+	These
+	Those
+428	He said, “We came here last week.” → He said that they had come ___ the week before.
+	There
+	It
+	these place
+	those place
+429	She said, “I can solve this problem.” → She said that she ___ solve that problem.
+	Could
+	Have to
+	May
+	Must
+430	He said, “I have to leave.” → He said that he ___ leave.
+	had to
+	have to
+	Must
+	Should
+431	She said, “I will help you.” → She said that she would help ___.
+	Me
+	Her
+	Them
+	Him
+432	He said, “Give me your book.” → He told me to give ___ book.
+	My 
+	His 
+	Her
+	Their
+433	She said, “I love my job.” → She said that she loved ___ job.
+	Her
+	Its
+	His
+	Their
+434	He said, “We will invite you.” → He said that they would invite ___.
+	Me
+	You
+	Them
+	Him
+435	She said, “I am your friend.” → She said that she was ___ friend.
+	My
+	His
+	Her
+	Their
+436	He said, “I don’t like this.” → He said that he ___ like that.
+	didn’t
+	Not
+	haven’t
+	don’t
+437	She said, “I didn’t go there.” → She said that she ___ there.
+	hadn’t gone
+	did go
+	don’t go
+	not gone
+438	He said, “I am studying English.” → He said that he ___ English.
+	was studying
+	not studies
+	Study
+	are studying
+439	She said, “I have never seen this.” → She said that she ___ that.
+	had never seen
+	never saw
+	have seen
+	Don't see
+440	He said, “I will not forget this.” → He said that he ___ forget that.
+	would not
+	don't
+	did not
+	are not
